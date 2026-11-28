@@ -12,7 +12,7 @@ import {
  * - Images are Unsplash URLs; swap for your own optimized files (WebP/AVIF) in production.
  */
 
-const STUDIO = { name: "Studio Vantage", phone: "+91 9029294040", wa: "9029294040", email: "ar.vrutikagohil@gmail.com", address: "Sector-7, Shantinagar, Mira Road East, Maharashtra, India, Mumbai 401107." };
+const STUDIO = { name: "Studio Vantage", phone: "+91 9029294040", wa: "9029294040", email: "info@studiovantage.co.in", address: "Sector-7, Shantinagar, Mira Road East, Maharashtra, India, Mumbai 401107." };
 const img = (id: string, w = 1600) => `https://images.unsplash.com/${id}?auto=format&fit=crop&q=75&w=${w}`;
 
 const IMAGES = {
